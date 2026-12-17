@@ -101,7 +101,8 @@ U5 is a 6-pin boost LED driver (VIN, SW, EN, GND, FB, OV) driving the panel's LE
 string between `LEDA` and `LEDK`, with R12 as the current-sense resistor on FB. Its EN
 is GPIO38 through R13, with R14 to ground, so the backlight is off whenever GPIO38
 floats — at reset, in deep sleep — and PWM on EN dims it (the display library uses
-5 kHz, 12-bit LEDC). Values and part number aren't printed. **TODO (bench):** the
+1 kHz, 12-bit LEDC: U5 seems to need about 150 µs to start at each pulse, so much faster
+PWM leaves it dark over most of the range). Values and part number aren't printed. **TODO (bench):** the
 backlight's share of the ~260 mA.
 
 ## Sound — README-sound.md
