@@ -1,0 +1,53 @@
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+ESP32S3_4848S040_Board	KEYWORD1
+ThreadsafeWire	KEYWORD1
+board	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+begin	KEYWORD2
+begun	KEYWORD2
+modelName	KEYWORD2
+panelWidth	KEYWORD2
+panelHeight	KEYWORD2
+scanI2C	KEYWORD2
+lcdReset	KEYWORD2
+lcdSpiWrite	KEYWORD2
+touchReset	KEYWORD2
+touchAddress	KEYWORD2
+relayBegin	KEYWORD2
+relay	KEYWORD2
+relayState	KEYWORD2
+relaysOff	KEYWORD2
+audioPower	KEYWORD2
+ampEnable	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+SDA_PIN	LITERAL1
+SCL_PIN	LITERAL1
+LCD_CS_PIN	LITERAL1
+LCD_SCK_PIN	LITERAL1
+LCD_SDA_PIN	LITERAL1
+BACKLIGHT_PIN	LITERAL1
+SD_CS_PIN	LITERAL1
+SD_MOSI_PIN	LITERAL1
+SD_SCK_PIN	LITERAL1
+SD_MISO_PIN	LITERAL1
+RELAY1_PIN	LITERAL1
+RELAY2_PIN	LITERAL1
+RELAY3_PIN	LITERAL1
+RELAY_COUNT	LITERAL1
+I2S_DOUT_PIN	LITERAL1
+I2S_LRCLK_PIN	LITERAL1
+I2S_BCLK_PIN	LITERAL1
+UART0_TX_PIN	LITERAL1
+UART0_RX_PIN	LITERAL1
+BOOT_PIN	LITERAL1
